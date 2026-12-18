@@ -5,8 +5,8 @@ I'm an MCA student in Nagpur who likes turning messy real-world problems into wo
 ## My top projects
 
 - ✈️ **[AI Travel Assistant](https://github.com/codeswith/AI-Travel-assistant)**: an AI-powered assistant that helps plan trips
-- 🎬 **[FilmPay Pro](https://github.com/codeswith/FlimPay-pro)**: a payroll platform for film crews, with PDF deal memos and an AI assistant (LangChain + GPT-4o-mini) that answers questions from your own data
-- 🏢 **[Payroll Pro](https://github.com/codeswith/payroll-pro)**: role-based logins, attendance, leave, and payslips that generate themselves
+- 🎬 **[FilmPay Pro](https://github.com/codeswith/FilmPay-Pro)**: a payroll platform for film crews, with PDF deal memos and an AI assistant (LangChain + GPT-4o-mini) that answers questions from your own data
+- 🏢 **[Payroll Pro](https://github.com/codeswith/Payroll-Pro-Employee-payroll-management)**: role-based logins, attendance, leave, and payslips that generate themselves
 
 ## What I build with
 
